@@ -1,0 +1,5 @@
+{
+  "name": "LongImg Splitter",
+  "description": "专业长图分割工具，将长截图切割合并为多页 PDF，支持自定义纸张、边距和重叠区域。",
+  "requestFramePermissions": []
+}
